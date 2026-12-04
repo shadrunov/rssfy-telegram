@@ -7,7 +7,15 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 16:15:58 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 09:05:24 +0000</lastBuildDate>
+    <item>
+      <title>Когда начал было разбираться в немецких предлогах, но тут…</title>
+      <link>https://t.me/kpfkino/1877</link>
+      <description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/kpfkino/1877.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;
+Когда начал было разбираться в немецких предлогах, но тут…</description>
+      <guid isPermaLink="false">https://t.me/kpfkino/1877</guid>
+      <pubDate>Mon, 16 Nov 2026 12:17:01 +0000</pubDate>
+    </item>
     <item>
       <title>Old but gold</title>
       <link>https://t.me/kpfkino/1882</link>
@@ -244,13 +252,6 @@ unendlich sanft in seinen Händen hält.&lt;br&gt;
 #redewendungdestages</description>
       <guid isPermaLink="false">https://t.me/kpfkino/1870</guid>
       <pubDate>Mon, 19 Oct 2026 11:32:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Post #1869</title>
-      <link>https://t.me/kpfkino/1869</link>
-      <description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/kpfkino/1869.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://t.me/kpfkino/1869</guid>
-      <pubDate>Thu, 15 Oct 2026 11:41:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
