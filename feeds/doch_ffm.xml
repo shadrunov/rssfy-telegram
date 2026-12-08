@@ -7,7 +7,23 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 23:33:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 09:44:08 +0000</lastBuildDate>
+    <item>
+      <title>В жилом доме во Франкфурте произошёл взрыв и пожар</title>
+      <link>https://t.me/doch_ffm/677</link>
+      <description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/doch_ffm/677.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;
+&lt;b&gt;В жилом доме во Франкфурте произошёл взрыв и пожар&lt;/b&gt;&lt;br&gt;
+&lt;br&gt;
+В воскресенье в подвале многоквартирного дома в районе Goldstein произошёл пожар, которому предшествовал взрыв. На место прибыли около 50 пожарных. Причина взрыва пока неизвестна.&lt;br&gt;
+&lt;br&gt;
+Позже вечером дым снова пошёл из здания: около 23:15 пожарным пришлось вернуться. По их данным, заново загорелся тлеющий очаг. На этот раз с огнём боролись 25 сотрудников, используя воду и пену.&lt;br&gt;
+&lt;br&gt;
+К счастью, пожар удалось потушить. Что именно вызвало взрыв, предстоит выяснить. Еще один загадочный взрыв в копилку к предыдущим.&lt;br&gt;
+&lt;br&gt;
+Источник: &lt;a href="fr.de"&gt;fr.de&lt;/a&gt;</description>
+      <guid isPermaLink="false">https://t.me/doch_ffm/677</guid>
+      <pubDate>Tue, 08 Dec 2026 08:04:33 +0000</pubDate>
+    </item>
     <item>
       <title>Франкфурт остался без новой 135-метровой башни</title>
       <link>https://t.me/doch_ffm/676</link>
@@ -240,23 +256,6 @@ S6:&lt;b&gt; ме&lt;/b&gt;жду Frankfurt West и Frankfurt Süd будет х
 📍 Г&lt;b&gt;де:&lt;/b&gt; Gateway Gardens Ocean Club, Jean-Gardner-Batten-Straße 1, Frankfurt</description>
       <guid isPermaLink="false">https://t.me/doch_ffm/663</guid>
       <pubDate>Tue, 24 Nov 2026 14:34:50 +0000</pubDate>
-    </item>
-    <item>
-      <title>🌮 Taco Bell открылся в Гессене. Но ехать из Франкфурта только ради тако мы бы...</title>
-      <link>https://t.me/doch_ffm/668</link>
-      <description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/doch_ffm/668.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;
-&lt;b&gt;🌮 Taco Bell открылся в Гессене. Но ехать из Франкфурта только ради тако мы бы не советовали&lt;br&gt;
-&lt;/b&gt;&lt;br&gt;
-26 ноября в Pfungstadt открылся первый Taco Bell в Гессене и всего второй в Германии. В день открытия у ресторана выстроилась очередь. Некоторые гости даже приезжали ради сети из Нидерландов.&lt;br&gt;
-&lt;br&gt;
-В меню классика американского Tex-Mex: тако, буррито и кесадильи. Правда, вкус немного отличается от американского оригинала: некоторые ингредиенты, разрешённые в США, в Европе запрещены.&lt;br&gt;
-&lt;br&gt;
-📍 Гд&lt;b&gt;е: &lt;/b&gt;B426, Pfungstadt&lt;br&gt;
-🚗 Из Франкфурта: около 40–45 минут на машине&lt;br&gt;
-&lt;br&gt;
-В общем, специально устраивать гастрономическую экспедицию из Франкфурта, пожалуй, не стоит. Но если будете проездом через Pfungstadt, теперь знаете, где можно познакомиться с Taco Bell.</description>
-      <guid isPermaLink="false">https://t.me/doch_ffm/668</guid>
-      <pubDate>Mon, 30 Nov 2026 10:44:58 +0000</pubDate>
     </item>
   </channel>
 </rss>
