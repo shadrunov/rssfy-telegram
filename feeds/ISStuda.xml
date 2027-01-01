@@ -7,7 +7,17 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:39:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 18:42:39 +0000</lastBuildDate>
+    <item>
+      <title>Heads up for the holidays! In Germany, shops are closed on public holidays an...</title>
+      <link>https://t.me/ISStuda/405</link>
+      <description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/ISStuda/405.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;
+Heads up for the holidays! In Germany, shops are closed on public holidays and Sundays, and this year that means a long-closed stretch from Friday 25 to Sunday 27 December. &lt;br&gt;
+ &lt;br&gt;
+Plan your groceries in advance, especially if you are staying in Darmstadt over the break. Opening hours differ between shops, so it is worth checking your local supermarket's times.</description>
+      <guid isPermaLink="false">https://t.me/ISStuda/405</guid>
+      <pubDate>Wed, 16 Dec 2026 08:00:41 +0000</pubDate>
+    </item>
     <item>
       <title>Winter Break at ISS</title>
       <link>https://t.me/ISStuda/403</link>
@@ -130,14 +140,6 @@ TUCaN: Restricted access&lt;br&gt;
 &lt;b&gt;From 4 January 2027, TUCaN will be fully available again.&lt;/b&gt;</description>
       <guid isPermaLink="false">https://t.me/ISStuda/406</guid>
       <pubDate>Thu, 17 Dec 2026 20:57:53 +0000</pubDate>
-    </item>
-    <item>
-      <title>Post #396</title>
-      <link>https://t.me/ISStuda/396</link>
-      <description>&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/ISStuda/396.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;
-&lt;p&gt;&lt;img src="https://raw.githubusercontent.com/shadrunov/rssfy-telegram/main/feeds/media/ISStuda/397.jpg" alt="Photo" style="max-width:100%;"&gt;&lt;/p&gt;</description>
-      <guid isPermaLink="false">https://t.me/ISStuda/396</guid>
-      <pubDate>Mon, 02 Nov 2026 14:18:54 +0000</pubDate>
     </item>
   </channel>
 </rss>
